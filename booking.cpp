@@ -1,4 +1,5 @@
 #include "booking.hpp"
+min mana
 
 #include <iostream>
 
